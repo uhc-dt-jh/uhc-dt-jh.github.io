@@ -1,5 +1,14 @@
 [
   {
+    "rating": 1,
+    "title": "",
+    "body": "\t지역 검색으로 안됨?.. 뭘 어떻게 써야하는거임",
+    "author": "가가유",
+    "date": "2026-12-02T17:00:18",
+    "version": "2.1.1",
+    "device": "Galaxy S26 Ultra"
+  },
+  {
     "rating": 5,
     "title": "",
     "body": "\t사용하기 편리합니다.",
@@ -43,14 +52,5 @@
     "date": "2026-11-27T12:07:16",
     "version": "2.0.17",
     "device": "Galaxy S24"
-  },
-  {
-    "rating": 5,
-    "title": "",
-    "body": "\t전반적으로 사용편리한 UI가 맘에 듭니다",
-    "author": "Jaemin Lee",
-    "date": "2026-11-26T09:51:10",
-    "version": "2.0.17",
-    "device": "Galaxy S24 Ultra"
   }
 ]
